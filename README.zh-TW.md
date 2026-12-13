@@ -2,7 +2,7 @@
   <img src="assets/veyntic-icon.svg" alt="Veyntic Desktop Logo" width="96" height="96" />
 </p>
 
-<h1 align="center">Veyntic Desktop v1.0.5</h1>
+<h1 align="center">Veyntic Desktop v1.0.9</h1>
 
 <p align="center">
   <a href="README.md">English</a> | <a href="README.zh-TW.md">繁體中文</a> | <a href="RELEASE_NOTES.md">發佈說明</a>
@@ -25,7 +25,7 @@
      - *若出現 Windows SmartScreen 藍色提示*：請點擊 **「其他資訊」→「仍要執行」**（詳見下方說明）。
   3. 啟動後跟隨動態島 3 步驟新手引導即可上手。
 - **方式二：免安裝版（解壓即用）**
-  1. 下載 **`NexoraDesktop-v1.0.5.zip`** 並完整解壓至非系統保護資料夾（例如 `D:\Tools\Veyntic\`）。
+  1. 下載 **`NexoraDesktop-v1.0.9.zip`** 並完整解壓至非系統保護資料夾（例如 `D:\Tools\Veyntic\`）。
   2. 確認 `Nexora.exe` 與 `Nexora.exe.config` 位於同一資料夾，雙擊 `Nexora.exe` 即可啟動 **Veyntic Desktop**。
 
 ### macOS（Apple Silicon M1 / M2 / M3 / M4，macOS 13 以上）
@@ -47,10 +47,12 @@
 
 ## 核心功能亮點
 
-### 1. 跨裝置極速快傳（LAN Drop，Windows ↔ macOS 互通）
-- **四通道自動探索 + TCP 雙向探測**：啟動即於背景常駐，透過所有作用中 IPv4 介面定向子網廣播、有限廣播、區域網路多播（`239.255.45.87`）與 `discover` 單播即時回覆毫秒級發現裝置；遇到會封鎖廣播的公司／學校 Wi-Fi，也可輸入 `IP`（或 `IP:Port`）點「探測加入」透過 TCP 雙向握手直連。
+### 1. 跨裝置極速快傳（LAN Drop，Windows ↔ macOS ↔ iPhone / Android 全面互通）
+- **原生相容 LocalSend v2 協定（含 HTTPS 加密）**：iPhone / Android 只要裝免費開源的 **LocalSend App**，一打開就會在同 Wi-Fi 下自動與 Veyntic 電腦互相發現（UDP Multicast `224.0.0.167:53317` + 內建原生自簽 RSA-2048 HTTPS 加密），免改手機設定即可雙向快傳照片、影片、檔案、資料夾與文字／網址。
+- **免裝 App 手機掃碼快傳（Web Drop）**：動態島內建高對比 **QR Code** 與一次性 8 碼配對碼，直接與現有 TCP 埠單埠分流（免管理員權限、免額外開埠）；沒裝 App 的 iPhone / Android 相機一掃即可透過深色毛玻璃行動網頁雙向互傳多張照片、大檔影片與文字。
+- **四通道自動探索 + TCP 雙向探測**：啟動即於背景常駐，透過所有作用中 IPv4 介面定向子網廣播、有限廣播、區域網路多播（`239.255.45.87`）與 `discover` 單播即時回覆毫秒級發現裝置；遇到會封鎖廣播的公司／學校 Wi-Fi，也可輸入 `IP`（或 `IP:Port`）點「探測加入」直連 Veyntic 或 LocalSend 裝置。
 - **不只傳單一檔案**：支援**多檔案批次傳送**、**整個資料夾自動壓縮傳送與安全解壓還原**、**免配對快速傳送文字／網址／目前剪貼簿（截圖圖片、文字、檔案）**、拖曳檔案至裝置卡片即傳，並附「最近收到項目」一鍵複製／開啟。
-- **跨裝置加密剪貼簿同步與防火牆助手**：支援持久化裝置配對 ID、AES-256-CBC 加密文字／5 MB 內圖片自動同步，Windows 端內建一鍵「放行防火牆」按鈕。
+- **跨裝置加密剪貼簿同步與防火牆助手**：支援持久化裝置配對 ID、AES-256-CBC 加密文字／5 MB 內圖片自動同步，Windows 端內建一鍵「放行防火牆」按鈕（同步放行 `45876/45877` 與 LocalSend `53317`）。
 
 ### 2. 動態島中樞（Dynamic Island，Windows 11 & macOS）
 - **流體懸停與選檔防收合**：游標移至頂端膠囊平滑展開（全螢幕遊戲自動隱身防干擾），可自訂收合時間（`0～600 ms`），並在開啟選檔／選資料夾對話框與傳檔期間全程鎖定動態島絕不誤關。

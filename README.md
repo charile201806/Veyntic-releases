@@ -8,7 +8,7 @@
   <a href="README.md">English</a> | <a href="README.zh-TW.md">繁體中文</a> | <a href="RELEASE_NOTES.md">Release Notes</a>
 </p>
 
-**Veyntic Desktop** (`v1.0.5`, formerly *Nexora Desktop*) is a lightweight, native **Windows 11 x64 & macOS (Apple Silicon)** productivity hub. Crafted with pure native WPF on Windows and SwiftUI / AppKit on macOS (zero bloated third-party runtimes), Veyntic combines Acrylic / vibrancy glass, 1px specular borders, 9 curated themes, and instant 5-language switching into a unified **Dynamic Island Hub**, **Cross-Device LAN Drop**, **Offline Real-Time Speech Translation**, **Local Ollama AI & Macro Pipelines**, **Enhanced Clipboard & File Stash**, and **System Self-Healing Tools**.
+**Veyntic Desktop** (`v1.0.9`, formerly *Nexora Desktop*) is a lightweight, native **Windows 11 x64 & macOS (Apple Silicon)** productivity hub. Crafted with pure native WPF on Windows and SwiftUI / AppKit on macOS (zero bloated third-party runtimes), Veyntic combines Acrylic / vibrancy glass, 1px specular borders, 9 curated themes, and instant 5-language switching into a unified **Dynamic Island Hub**, **Cross-Device LAN Drop**, **Offline Real-Time Speech Translation**, **Local Ollama AI & Macro Pipelines**, **Enhanced Clipboard & File Stash**, and **System Self-Healing Tools**.
 
 ---
 
@@ -25,7 +25,7 @@ Download from the [Latest GitHub Release](https://github.com/charile201806/nexor
      - *If Windows SmartScreen appears*: click **More info** → **Run anyway** (see [SmartScreen Notice](#windows-smartscreen-notice)).
   3. Follow the prompts to install and create **Veyntic Desktop** Start Menu / Desktop shortcuts.
 - **Option 2: Portable Version**
-  1. Download **`NexoraDesktop-v1.0.5.zip`** from [GitHub Releases](https://github.com/charile201806/nexora-releases/releases/latest).
+  1. Download **`NexoraDesktop-v1.0.9.zip`** from [GitHub Releases](https://github.com/charile201806/nexora-releases/releases/latest).
   2. Extract the entire ZIP to a non-system folder (e.g., `D:\Tools\Veyntic\`) and keep `Nexora.exe` + `Nexora.exe.config` together.
   3. Double-click `Nexora.exe` to launch **Veyntic Desktop**.
 
@@ -49,10 +49,12 @@ To keep downloads lightweight, large AI and speech models are stored separately 
 
 ## Core Highlights
 
-### 1. Cross-Device LAN Drop (Windows ↔ macOS)
-- **Zero-Config Multi-Channel Discovery**: Auto-starts in the background with directed subnet broadcast across all active IPv4 interfaces, limited broadcast, LAN Multicast (`239.255.45.87`), instant unicast `discover` replies, and **TCP Probe** (`IP` or `IP:Port`) for strict corporate/campus Wi-Fi networks.
+### 1. Cross-Device LAN Drop (Windows ↔ macOS ↔ iPhone / Android)
+- **Native LocalSend v2 Interoperability (HTTPS TLS)**: Automatically discovers and exchanges photos, videos, files, folders, and text with the free **LocalSend** app on **iPhone / iPad / Android** over LAN Multicast (`224.0.0.167:53317`) and encrypted HTTPS (`53317`) with cached self-signed RSA-2048 X.509 certificates — no mobile configuration changes needed.
+- **Zero-App Mobile QR Web Drop**: Built-in mobile web app multiplexed on the existing LAN Drop port (`45877`) with high-contrast QR Code and one-time pairing token — scan with an iPhone or Android camera to stream photos/files/text both ways without installing any mobile app.
+- **Zero-Config Multi-Channel Discovery**: Auto-starts in the background with directed subnet broadcast across all active IPv4 interfaces, limited broadcast, LAN Multicast (`239.255.45.87`), instant unicast `discover` replies, and **TCP Probe** (`IP` or `IP:Port`, auto-fallback to LocalSend) for strict corporate/campus Wi-Fi networks.
 - **Beyond Single Files**: Send **multiple files**, **entire folders** (auto-zip & safe Zip-Slip-protected unzip), **instant text / URLs**, and **current clipboard content** (screenshots, images, links, or copied files) with drag-and-drop onto peer cards and a **Recent Received** quick-copy/open history.
-- **Encrypted Clipboard Sync**: Optional AES-256-CBC cross-device clipboard sync with persistent device pairing IDs and one-click Windows Firewall rule setup.
+- **Encrypted Clipboard Sync**: Optional AES-256-CBC cross-device clipboard sync with persistent device pairing IDs and one-click Windows Firewall rule setup (covering ports `45876/45877` & `53317`).
 
 ### 2. Dynamic Island Hub (Windows 11 & macOS)
 - **Fluid Hover & Dialog Lock**: Hover the top edge pill to expand (auto-hides in fullscreen games), customize collapse speed (`0–600 ms`), and keep the Island locked open while selecting files/folders or transferring items.

@@ -1,8 +1,8 @@
-# Veyntic Desktop v1.1.0 Release Notes
+# Veyntic Desktop v1.1.1 Release Notes
 
 > **Liquid Dynamic Island Animation Overhaul, Wired Ethernet LAN Drop Discovery, Web Drop HTTP Range Resume & Security Hardening** — major dual-platform update for Windows 11 x64 and macOS (Apple Silicon).
 
-## What's New (`v1.1.0` · English)
+## What's New (`v1.1.1` · English)
 
 - **True Liquid-Morph Dynamic Island & Motion Overhaul (Windows 11)**:
   - Replaced the fixed-size Windows 11 DWM Acrylic box on Dynamic Island and tray flyouts with a true per-pixel transparent layered morphing shell (`AllowsTransparency = true`).
@@ -24,22 +24,22 @@
   - Instant **Clipboard Color Swatch Preview** pill on Dynamic Island when copying `#HEX` or `rgb(...)` color codes.
   - **Low-Battery Motion Saver**: automatically simplifies animations when unplugged at ≤ 20% battery and restores full spring physics when plugged in.
 
-### Release Files (`v1.1.0`)
+### Release Files (`v1.1.1`)
 | Platform | File | Description |
 | :--- | :--- | :--- |
 | Windows 11 x64 | `Nexora-Setup.exe` | Guided Windows installer for **Veyntic Desktop** |
-| Windows 11 x64 | `NexoraDesktop-v1.1.0.zip` | Portable release — extract and run `Nexora.exe` |
-| Windows 11 x64 | `Nexora-v1.1.0-light-update.zip` + `update.json` | Lightweight SHA-256 verified in-place auto-update package |
+| Windows 11 x64 | `NexoraDesktop-v1.1.1.zip` | Portable release — extract and run `Nexora.exe` |
+| Windows 11 x64 | `Nexora-v1.1.1-light-update.zip` + `update.json` | Lightweight SHA-256 verified in-place auto-update package |
 | macOS Apple Silicon | `Nexora-macOS-arm64.dmg` | Drag-and-drop DMG (**Veyntic for Mac**) containing signed **`Veyntic.app`** |
-| macOS Apple Silicon | `Nexora-v1.1.0-macos-arm64-update.zip` + `update-macos.json` | Native SHA-256 verified in-place auto-update package |
+| macOS Apple Silicon | `Nexora-v1.1.1-macos-arm64-update.zip` + `update-macos.json` | Native SHA-256 verified in-place auto-update package |
 
 ---
 
-# Veyntic Desktop v1.1.0 更新說明（繁體中文）
+# Veyntic Desktop v1.1.1 更新說明（繁體中文）
 
 > **真流體動態島動畫全面重構、有線網卡桌機快傳探索修復、Web Drop 斷點續傳與多項安全／效能升級** — Windows 11 x64 與 macOS Apple Silicon 雙平台同步更新！
 
-## 本次更新亮點（`v1.1.0`）
+## 本次更新亮點（`v1.1.1`）
 
 - **真流體形變動態島與全介面微動畫重構（Windows 11）**：
   - 移除動態島與浮動面板受限於 Win11 固定尺寸 DWM 方框的限制，改採透明分層形變畫布：外殼、5px↔26px 圓角、雙層純向量環境陰影與四邊 1px 微光邊框皆從頂端 `112×10` 細長藥丸平滑綻放與流暢收回。

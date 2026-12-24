@@ -2,7 +2,7 @@
   <img src="assets/veyntic-icon.svg" alt="Veyntic Desktop Logo" width="96" height="96" />
 </p>
 
-<h1 align="center">Veyntic Desktop v1.2.0</h1>
+<h1 align="center">Veyntic Desktop v1.2.1</h1>
 
 <p align="center">
   <a href="README.md">English</a> | <a href="README.zh-TW.md">繁體中文</a> | <a href="RELEASE_NOTES.md">發佈說明</a>
@@ -20,16 +20,16 @@
 > 直接使用系統內建 `.NET Framework 4.8`（Windows 11 Build 22000 以上），無需額外安裝執行環境。
 
 - **方式一：Windows 安裝程式（推薦）**
-  1. 下載 [**Nexora-Setup.exe**](https://github.com/charile201806/Veyntic-releases/releases/latest/download/Nexora-Setup.exe)（為維持舊版平滑升級相容保留原下載檔名）。
-  2. 雙擊啟動 **Veyntic Desktop** 安裝精靈（免系統管理員權限，升級會自動替換舊捷徑為 **Veyntic Desktop**）。
+  1. 下載 [**Veyntic-Setup.exe**](https://github.com/charile201806/Veyntic-releases/releases/latest/download/Veyntic-Setup.exe)。
+  2. 雙擊啟動 **Veyntic Desktop** 安裝精靈（免系統管理員權限，舊版升級會自動切換至 `Veyntic.exe` 並保留全部設定與模型）。
      - *若出現 Windows SmartScreen 藍色提示*：請點擊 **「其他資訊」→「仍要執行」**（詳見下方說明）。
   3. 啟動後跟隨動態島 3 步驟新手引導即可上手。
 - **方式二：免安裝版（解壓即用）**
-  1. 下載 **`NexoraDesktop-v1.2.0.zip`** 並完整解壓至非系統保護資料夾（例如 `D:\Tools\Veyntic\`）。
-  2. 確認 `Nexora.exe` 與 `Nexora.exe.config` 位於同一資料夾，雙擊 `Nexora.exe` 即可啟動 **Veyntic Desktop**。
+  1. 下載 **`VeynticDesktop-v1.2.1.zip`** 並完整解壓至非系統保護資料夾（例如 `D:\Tools\Veyntic\`）。
+  2. 確認 `Veyntic.exe` 與 `Veyntic.exe.config` 位於同一資料夾，雙擊 `Veyntic.exe` 即可啟動 **Veyntic Desktop**。
 
 ### macOS（Apple Silicon M1 / M2 / M3 / M4，macOS 13 以上）
-1. 下載 [**Nexora-macOS-arm64.dmg**](https://github.com/charile201806/Veyntic-releases/releases/latest/download/Nexora-macOS-arm64.dmg)。
+1. 下載 [**Veyntic-macOS-arm64.dmg**](https://github.com/charile201806/Veyntic-releases/releases/latest/download/Veyntic-macOS-arm64.dmg)。
 2. 打開映像檔（**Veyntic for Mac**），將 **`Veyntic.app`** 拖曳至「應用程式（Applications）」資料夾。
 3. 開啟 **Veyntic** 並依指示授予區域網路／音訊／輔助使用權限（採用固定程式碼簽章憑證，往後原地更新將永久保留授權、免重複勾選）。
 

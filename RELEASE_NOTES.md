@@ -1,39 +1,33 @@
-# Veyntic Desktop v1.2.3 Release Notes
+# Veyntic Desktop v1.2.4 Release Notes
 
-> **True Apple OLED Pure-Black Floating Dynamic Island Capsule & 6-Bar Perceptual Audio Equalizer** — hardware-grade visual refinement for Windows 11 x64 and macOS (Apple Silicon).
+> **Reliable Now-Playing Media Title & Thumbnail Detection (Multi-Session SMTC + Browser Title Fallback)** — dual-platform update for Windows 11 x64 and macOS (Apple Silicon).
 
-## What's New (`v1.2.3` · English)
+## What's New (`v1.2.4` · English)
 
-- **Apple OLED Pure-Black Hardware Capsule (`268×24` floating pill)**:
-  - Replaced the navy-grey gradient with true OLED pitch-black (`#000000`) paired with a soft floating ambient drop shadow (with dedicated transparent shadow bleed padding so edges never clip on light wallpapers) and an ultra-fine `0.75px` optical rim.
-  - Added a subtle artwork-tinted ambient radial glow behind the concentric `16×16` album thumbnail on the left edge.
-  - Refined typography to calm `10.2pt` Regular `#EDEFF4` with generous vertical breathing room and a silky right-edge `OpacityMask` fade-out (replacing blocky `...` truncation).
-- **6-Bar Perceptual Live Audio Equalizer**:
-  - Upgraded to 6 crisp `1.45px` bars with logarithmic perceptual gain (`Pow(energy * 2.6, 0.45)`) so normal YouTube speech and low-volume playback stay lively and expressive instead of collapsing into flat dots.
-- **Includes All v1.2.2 Improvements**:
-  - Unified fixed expanded Dynamic Island size across all tabs (**`648×528`** on Windows, **`640×516`** on macOS) with zero resizing between Controls and Chat.
+- **Fixed "媒體播放中" Not Showing Song/Video Title (Windows 11)**:
+  - Subscribed to `SessionsChanged` in `SmtcService` and added `SelectBestSession()` to prioritize actively `Playing` media sessions across `GetSessions()` instead of getting stuck on a paused background tab or null `GetCurrentSession()`.
+  - Added automatic transient retry on `TryGetMediaPropertiesAsync()` COM errors or empty initial titles when switching YouTube tracks, plus throttled `2.5s` SMTC auto-refresh whenever WASAPI detects live audio playback without a resolved title.
+  - Added a zero-overhead Win32 browser/player window-title fallback (`YouTube`, `YouTube Music`, `Spotify`, `Bilibili`, `Twitch`, `SoundCloud`, `VLC`, `PotPlayer`, supporting Chrome / Edge / Brave / Firefox / Opera / Arc) so song titles still display reliably even when browser hardware media keys / SMTC are disabled.
 
-### Release Files (`v1.2.3`)
+### Release Files (`v1.2.4`)
 | Platform | File | Description |
 | :--- | :--- | :--- |
 | Windows 11 x64 | `Veyntic-Setup.exe` | Guided Windows installer for **Veyntic Desktop** |
-| Windows 11 x64 | `VeynticDesktop-v1.2.3.zip` | Portable release — extract and run `Veyntic.exe` |
-| Windows 11 x64 | `Veyntic-v1.2.3-light-update.zip` + `update.json` | Lightweight SHA-256 verified in-place auto-update package |
+| Windows 11 x64 | `VeynticDesktop-v1.2.4.zip` | Portable release — extract and run `Veyntic.exe` |
+| Windows 11 x64 | `Veyntic-v1.2.4-light-update.zip` + `update.json` | Lightweight SHA-256 verified in-place auto-update package |
 | macOS Apple Silicon | `Veyntic-macOS-arm64.dmg` | Drag-and-drop DMG (**Veyntic for Mac**) containing signed **`Veyntic.app`** |
-| macOS Apple Silicon | `Veyntic-v1.2.3-macos-arm64-update.zip` + `update-macos.json` | Native SHA-256 verified in-place auto-update package |
+| macOS Apple Silicon | `Veyntic-v1.2.4-macos-arm64-update.zip` + `update-macos.json` | Native SHA-256 verified in-place auto-update package |
 
 ---
 
-# Veyntic Desktop v1.2.3 更新說明（繁體中文）
+# Veyntic Desktop v1.2.4 更新說明（繁體中文）
 
-> **Apple OLED 純黑硬體級懸浮動態島膠囊 & 六軌感知動態頻譜** — Windows 11 x64 與 macOS Apple Silicon 雙平台同步精雕！
+> **徹底修復動態島播放音樂／YouTube 時只顯示「媒體播放中」而不顯示歌名的問題** — Windows 11 x64 與 macOS Apple Silicon 雙平台同步更新！
 
-## 本次更新亮點（`v1.2.3`）
+## 本次更新亮點（`v1.2.4`）
 
-- **純黑 OLED 硬體級懸浮收合膠囊（`268×24`）**：
-  - 移除帶灰藍感的漸層，全面改用真正深邃的 **OLED 純黑 `#000000`**，搭配**柔和立體懸浮陰影**（視窗預留完整柔影邊距不裁切）與超細微 `0.75px` 輪廓線，在淺色視窗與深色桌布上都具立體浮雕質感。
-  - 左側 `16×16` 圓角封面後方加入微弱封面主色氛圍暈染，與純黑膠囊自然融合。
-  - 字體精調為沉穩清爽的 `10.2pt` 標準字重與柔和鈦白色，上下留白更充裕；長標題右緣採 **絲滑漸層淡出（`OpacityMask`）** 取代生硬 `...`。
-- **六軌對數感知動態音波**：
-  - 升級為 6 根 `1.45px` 極細音波條並加入對數感知增益，即使是一般 YouTube 人聲或低音量影片也能靈動起伏，不再縮成扁平小圓點。
-- **延續統一固定展開尺寸**：Windows 全分頁固定 `648×528`、macOS 固定 `640×516`，切換分頁絕不跳動。
+- **修復 SMTC 多工作階段抓取遺漏與切歌瞬斷**：
+  - `SmtcService` 補齊 `SessionsChanged` 監聽並改採 `SelectBestSession()` 主動掃描所有系統媒體工作階段，**優先鎖定正在「播放中」的來源**，不再因 Chrome／Edge／Spotify 存在多個暫停舊分頁而卡住不顯示歌名與封面。
+  - 切歌瞬間若 WinRT SMTC 暫時拋出 `COMException` 或空標題，改為自動延遲重試（500ms）而不再直接清空狀態；當系統偵測到聲音播放但尚未取得標題時，每 2.5 秒自動重整 SMTC。
+- **新增瀏覽器／播放器視窗標題零負擔備援**：
+  - 即使瀏覽器關閉硬體媒體鍵或 SMTC 未回報，仍能自動從開啟中的 YouTube、YouTube Music、Spotify、Bilibili、Twitch、SoundCloud、VLC、PotPlayer 等視窗標題擷取乾淨曲名（自動去除瀏覽器後綴、Edge 設定檔與 `(2)` 通知數字）即時顯示於動態島膠囊。

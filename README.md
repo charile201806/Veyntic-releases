@@ -8,7 +8,7 @@
   <a href="README.md">English</a> | <a href="README.zh-TW.md">繁體中文</a> | <a href="RELEASE_NOTES.md">Release Notes</a>
 </p>
 
-**Veyntic Desktop** (`v1.2.0`, formerly *Nexora Desktop*) is a lightweight, native **Windows 11 x64 & macOS (Apple Silicon)** productivity hub. Crafted with pure native WPF on Windows and SwiftUI / AppKit on macOS (zero bloated third-party runtimes), Veyntic combines Acrylic / vibrancy glass, 1px specular borders, 9 curated themes, and instant 5-language switching into a unified **Dynamic Island Hub**, **Cross-Device LAN Drop**, **Offline Real-Time Speech Translation**, **Local Ollama AI & Macro Pipelines**, **Enhanced Clipboard & File Stash**, and **System Self-Healing Tools**.
+**Veyntic Desktop** (`v1.2.1`, formerly *Nexora Desktop*) is a lightweight, native **Windows 11 x64 & macOS (Apple Silicon)** productivity hub. Crafted with pure native WPF on Windows and SwiftUI / AppKit on macOS (zero bloated third-party runtimes), Veyntic combines Acrylic / vibrancy glass, 1px specular borders, 9 curated themes, and instant 5-language switching into a unified **Dynamic Island Hub**, **Cross-Device LAN Drop**, **Offline Real-Time Speech Translation**, **Local Ollama AI & Macro Pipelines**, **Enhanced Clipboard & File Stash**, and **System Self-Healing Tools**.
 
 ---
 
@@ -20,17 +20,17 @@ Download from the [Latest GitHub Release](https://github.com/charile201806/Veynt
 > Uses Windows 11's built-in `.NET Framework 4.8` (Build 22000 or later) — no extra runtime required.
 
 - **Option 1: Windows Installer (Recommended)**
-  1. Download [**Nexora-Setup.exe**](https://github.com/charile201806/Veyntic-releases/releases/latest/download/Nexora-Setup.exe) (filename kept for seamless auto-update compatibility).
+  1. Download [**Veyntic-Setup.exe**](https://github.com/charile201806/Veyntic-releases/releases/latest/download/Veyntic-Setup.exe).
   2. Double-click to launch the **Veyntic Desktop** setup wizard (no admin privileges required).
      - *If Windows SmartScreen appears*: click **More info** → **Run anyway** (see [SmartScreen Notice](#windows-smartscreen-notice)).
   3. Follow the prompts to install and create **Veyntic Desktop** Start Menu / Desktop shortcuts.
 - **Option 2: Portable Version**
-  1. Download **`NexoraDesktop-v1.2.0.zip`** from [GitHub Releases](https://github.com/charile201806/Veyntic-releases/releases/latest).
-  2. Extract the entire ZIP to a non-system folder (e.g., `D:\Tools\Veyntic\`) and keep `Nexora.exe` + `Nexora.exe.config` together.
-  3. Double-click `Nexora.exe` to launch **Veyntic Desktop**.
+  1. Download **`VeynticDesktop-v1.2.1.zip`** from [GitHub Releases](https://github.com/charile201806/Veyntic-releases/releases/latest).
+  2. Extract the entire ZIP to a non-system folder (e.g., `D:\Tools\Veyntic\`) and keep `Veyntic.exe` + `Veyntic.exe.config` together.
+  3. Double-click `Veyntic.exe` to launch **Veyntic Desktop**.
 
 ### macOS (Apple Silicon M1 / M2 / M3 / M4, macOS 13+)
-1. Download [**Nexora-macOS-arm64.dmg**](https://github.com/charile201806/Veyntic-releases/releases/latest/download/Nexora-macOS-arm64.dmg).
+1. Download [**Veyntic-macOS-arm64.dmg**](https://github.com/charile201806/Veyntic-releases/releases/latest/download/Veyntic-macOS-arm64.dmg).
 2. Open the DMG (**Veyntic for Mac**) and drag **`Veyntic.app`** into **Applications**.
 3. Open **Veyntic** from Applications and allow the requested local network / audio / accessibility permissions once (preserved permanently across future updates via stable code signing).
 

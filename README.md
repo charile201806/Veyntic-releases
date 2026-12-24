@@ -8,7 +8,7 @@
   <a href="README.md">English</a> | <a href="README.zh-TW.md">繁體中文</a> | <a href="RELEASE_NOTES.md">Release Notes</a>
 </p>
 
-**Veyntic Desktop** (`v1.1.1`, formerly *Nexora Desktop*) is a lightweight, native **Windows 11 x64 & macOS (Apple Silicon)** productivity hub. Crafted with pure native WPF on Windows and SwiftUI / AppKit on macOS (zero bloated third-party runtimes), Veyntic combines Acrylic / vibrancy glass, 1px specular borders, 9 curated themes, and instant 5-language switching into a unified **Dynamic Island Hub**, **Cross-Device LAN Drop**, **Offline Real-Time Speech Translation**, **Local Ollama AI & Macro Pipelines**, **Enhanced Clipboard & File Stash**, and **System Self-Healing Tools**.
+**Veyntic Desktop** (`v1.2.0`, formerly *Nexora Desktop*) is a lightweight, native **Windows 11 x64 & macOS (Apple Silicon)** productivity hub. Crafted with pure native WPF on Windows and SwiftUI / AppKit on macOS (zero bloated third-party runtimes), Veyntic combines Acrylic / vibrancy glass, 1px specular borders, 9 curated themes, and instant 5-language switching into a unified **Dynamic Island Hub**, **Cross-Device LAN Drop**, **Offline Real-Time Speech Translation**, **Local Ollama AI & Macro Pipelines**, **Enhanced Clipboard & File Stash**, and **System Self-Healing Tools**.
 
 ---
 
@@ -25,7 +25,7 @@ Download from the [Latest GitHub Release](https://github.com/charile201806/Veynt
      - *If Windows SmartScreen appears*: click **More info** → **Run anyway** (see [SmartScreen Notice](#windows-smartscreen-notice)).
   3. Follow the prompts to install and create **Veyntic Desktop** Start Menu / Desktop shortcuts.
 - **Option 2: Portable Version**
-  1. Download **`NexoraDesktop-v1.1.1.zip`** from [GitHub Releases](https://github.com/charile201806/Veyntic-releases/releases/latest).
+  1. Download **`NexoraDesktop-v1.2.0.zip`** from [GitHub Releases](https://github.com/charile201806/Veyntic-releases/releases/latest).
   2. Extract the entire ZIP to a non-system folder (e.g., `D:\Tools\Veyntic\`) and keep `Nexora.exe` + `Nexora.exe.config` together.
   3. Double-click `Nexora.exe` to launch **Veyntic Desktop**.
 

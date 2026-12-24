@@ -2,7 +2,7 @@
   <img src="assets/veyntic-icon.svg" alt="Veyntic Desktop Logo" width="96" height="96" />
 </p>
 
-<h1 align="center">Veyntic Desktop v1.1.1</h1>
+<h1 align="center">Veyntic Desktop v1.2.0</h1>
 
 <p align="center">
   <a href="README.md">English</a> | <a href="README.zh-TW.md">繁體中文</a> | <a href="RELEASE_NOTES.md">發佈說明</a>
@@ -25,7 +25,7 @@
      - *若出現 Windows SmartScreen 藍色提示*：請點擊 **「其他資訊」→「仍要執行」**（詳見下方說明）。
   3. 啟動後跟隨動態島 3 步驟新手引導即可上手。
 - **方式二：免安裝版（解壓即用）**
-  1. 下載 **`NexoraDesktop-v1.1.1.zip`** 並完整解壓至非系統保護資料夾（例如 `D:\Tools\Veyntic\`）。
+  1. 下載 **`NexoraDesktop-v1.2.0.zip`** 並完整解壓至非系統保護資料夾（例如 `D:\Tools\Veyntic\`）。
   2. 確認 `Nexora.exe` 與 `Nexora.exe.config` 位於同一資料夾，雙擊 `Nexora.exe` 即可啟動 **Veyntic Desktop**。
 
 ### macOS（Apple Silicon M1 / M2 / M3 / M4，macOS 13 以上）

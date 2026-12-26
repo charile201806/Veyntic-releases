@@ -1,4 +1,4 @@
-# Veyntic Desktop v2.0.2 Release Notes
+# Veyntic Desktop v2.0.3 Release Notes
 
 > **Major v2.0.0 Upgrade — Lightweight Native Modular Core, Concave Meniscus + Liquid Glass Dual Themes, Preemptive Event Bus, System HUD, Lossless File Shelf, Quick Mirror & 10-Chapter Offline User Guide.**
 
@@ -24,7 +24,7 @@
 
 ---
 
-# Veyntic Desktop v2.0.2 更新說明（繁體中文）
+# Veyntic Desktop v2.0.3 更新說明（繁體中文）
 
 > **v2.0.0 重大升級 — 底層瘦身與按需模組載入、貼邊凹耳＋雙主題引擎、四層搶佔式事件匯流排、系統 HUD、無損檔案暫存架、快速照鏡子與 10 大章節離線說明中心！**
 
